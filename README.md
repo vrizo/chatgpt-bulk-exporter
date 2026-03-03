@@ -1,6 +1,6 @@
 # ChatGPT Bulk Exporter
 
-Bulk export ChatGPT conversations as Markdown, JSON, and HTML, including attachments, in a single ZIP file with project-based folders.
+Bulk export ChatGPT conversations as Markdown, JSON, and HTML, including attachments, in a single ZIP file with project-based folders. You will get a folder with all your chats that you can view locally or import to another tool.
 
 ## Script Info
 
@@ -13,9 +13,7 @@ Bulk export ChatGPT conversations as Markdown, JSON, and HTML, including attachm
 ## Features
 
 - Scan all conversations or a single ChatGPT project.
-- Filter by last activity date (`From` / `To`).
-- Stop scanning early when chats are older than your date range.
-- Group results by project (including `No Project`).
+- Filter by last activity date (optional `From` / `To`).
 - Multi-select with:
   - Select all / deselect all / invert
   - Per-project toggles
@@ -35,7 +33,6 @@ Bulk export ChatGPT conversations as Markdown, JSON, and HTML, including attachm
 - This script runs in your browser.
 - Your data is not sent to any server run by this project.
 - Exported data is fetched from ChatGPT web endpoints in your logged-in browser session and saved locally as a ZIP.
-- A third-party library (`marked`) is loaded from jsDelivr to render HTML output.
 
 ## Install (Violentmonkey Recommended)
 
@@ -48,7 +45,7 @@ Alternative: open Violentmonkey dashboard, create a new script, and paste the co
 
 ## Usage
 
-1. Open ChatGPT (`chatgpt.com` or `chat.openai.com`) and sign in.
+1. Open ChatGPT and sign in.
 2. Click the `Bulk Export` button at the bottom-left corner.
 3. Step 1: choose source (all chats or a project) and date range, then scan.
 4. Step 2: select conversations to export.
