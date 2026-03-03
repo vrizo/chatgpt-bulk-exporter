@@ -47,9 +47,9 @@ Alternative: open Violentmonkey dashboard, create a new script, and paste the co
 
 1. Open ChatGPT and sign in.
 2. Click the `Bulk Export` button at the bottom-left corner.
-3. Step 1: choose source (all chats or a project) and date range, then scan.
-4. Step 2: select conversations to export.
-5. Step 3: start export. You can pause/resume/cancel.
+3. Choose source (all chats or a project) and date range, then scan.
+4. Select conversations to export.
+5. Start export. You can pause/resume/cancel.
 6. When complete, click `Download ZIP`.
 
 ## Output Structure
