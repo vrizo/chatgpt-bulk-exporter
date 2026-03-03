@@ -1,5 +1,7 @@
 # ChatGPT Bulk Exporter
 
+[![ChatGPT Bulk Exporter](https://img.shields.io/badge/ChatGPT%20Bulk%20Exporter-Install%20in%20Violentmonkey-2ea44f?style=for-the-badge)](https://github.com/vrizo/chatgpt-bulk-exporter/raw/main/chatgpt-bulk-exporter.js)
+
 Bulk export ChatGPT conversations as Markdown, JSON, and HTML, including attachments, in a single ZIP file with project-based folders. You will get a folder with all your chats that you can view locally or import to another tool.
 
 ## Script Info
@@ -34,21 +36,25 @@ Bulk export ChatGPT conversations as Markdown, JSON, and HTML, including attachm
 - Your data is not sent to any server run by this project.
 - Exported data is fetched from ChatGPT web endpoints in your logged-in browser session and saved locally as a ZIP.
 
-## Install (Violentmonkey Recommended)
+## Install
+
+### Step-by-Step in Violentmonkey
 
 1. Install the Violentmonkey browser extension.
-2. Open this script URL:
+2. Open the Violentmonkey extension menu in your browser.
+3. Click `Add` (new userscript).
+4. In the editor or import dialog, add this URL:
    - `https://github.com/vrizo/chatgpt-bulk-exporter/raw/main/chatgpt-bulk-exporter.js`
-3. Violentmonkey will prompt to install. Confirm.
+5. Click `Install`.
 
-Alternative: open Violentmonkey dashboard, create a new script, and paste the content of `chatgpt-bulk-exporter.js`.
+Alternative: paste the full contents of `chatgpt-bulk-exporter.js` into a new userscript and save.
 
 ## Usage
 
 1. Open ChatGPT and sign in.
 2. Click the `Bulk Export` button at the bottom-left corner.
 3. Choose source (all chats or a project) and date range, then scan.
-4. Select conversations to export.
+4. Select conversations to export. Choose a reasonable amount of chats to avoid blocks.
 5. Start export. You can pause/resume/cancel.
 6. When complete, click `Download ZIP`.
 
