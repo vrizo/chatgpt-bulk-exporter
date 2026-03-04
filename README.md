@@ -1,7 +1,6 @@
 <img src="logo.png" alt="ChatGPT Bulk Exporter logo" width="72" align="right" />
 
 <br>
-<br>
 
 # ChatGPT Bulk Exporter
 
