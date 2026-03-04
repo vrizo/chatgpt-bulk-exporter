@@ -1,3 +1,8 @@
+<img src="logo.png" alt="ChatGPT Bulk Exporter logo" width="72" align="right" />
+
+<br>
+<br>
+
 # ChatGPT Bulk Exporter
 
 [![ChatGPT Bulk Exporter](https://img.shields.io/badge/ChatGPT%20Bulk%20Exporter-Install%20from%20Greasy%20Fork-ff9800?style=for-the-badge)](https://greasyfork.org/en/scripts/568283-chatgpt-bulk-exporter)
